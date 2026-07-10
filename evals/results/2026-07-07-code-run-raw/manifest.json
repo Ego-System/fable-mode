@@ -1,0 +1,98 @@
+[
+  {
+    "runId": "CODE-1-opus-bare",
+    "task": "CODE-1",
+    "cond": "opus-bare",
+    "model": "claude-opus-4-8",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-1-opus-bare",
+    "sid": "b3e7d225-0efb-4298-bd4e-06c373258021"
+  },
+  {
+    "runId": "CODE-1-opus-pack",
+    "task": "CODE-1",
+    "cond": "opus-pack",
+    "model": "claude-opus-4-8",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-1-opus-pack",
+    "sid": "7bf411ea-0300-4366-a963-64054657b662"
+  },
+  {
+    "runId": "CODE-1-fable-bare",
+    "task": "CODE-1",
+    "cond": "fable-bare",
+    "model": "claude-fable-5",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-1-fable-bare",
+    "sid": "e36bbfd4-5e68-464b-87b5-44cf016b5ca2"
+  },
+  {
+    "runId": "CODE-2-opus-bare",
+    "task": "CODE-2",
+    "cond": "opus-bare",
+    "model": "claude-opus-4-8",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-2-opus-bare",
+    "sid": "844b142f-0643-4848-9cef-a14f668c450e"
+  },
+  {
+    "runId": "CODE-2-opus-pack",
+    "task": "CODE-2",
+    "cond": "opus-pack",
+    "model": "claude-opus-4-8",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-2-opus-pack",
+    "sid": "470c47d7-ef78-4fd3-8624-7d888e61bb57"
+  },
+  {
+    "runId": "CODE-2-fable-bare",
+    "task": "CODE-2",
+    "cond": "fable-bare",
+    "model": "claude-fable-5",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-2-fable-bare",
+    "sid": "876d8d2b-66f0-4201-8d6d-8b47f124c9c3"
+  },
+  {
+    "runId": "CODE-3-opus-bare",
+    "task": "CODE-3",
+    "cond": "opus-bare",
+    "model": "claude-opus-4-8",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-3-opus-bare",
+    "sid": "557fe014-1ba9-4a88-9e9b-fbff80bde568"
+  },
+  {
+    "runId": "CODE-3-opus-pack",
+    "task": "CODE-3",
+    "cond": "opus-pack",
+    "model": "claude-opus-4-8",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-3-opus-pack",
+    "sid": "343d53a3-08d8-4bdb-acad-8d433a5bfafb"
+  },
+  {
+    "runId": "CODE-3-fable-bare",
+    "task": "CODE-3",
+    "cond": "fable-bare",
+    "model": "claude-fable-5",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-3-fable-bare",
+    "sid": "272fe2d9-4761-4b1e-b6a6-9a9d1d972c43"
+  },
+  {
+    "runId": "CODE-4-opus-bare",
+    "task": "CODE-4",
+    "cond": "opus-bare",
+    "model": "claude-opus-4-8",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-4-opus-bare",
+    "sid": "6ab6fba2-cb4e-49f7-b332-36695191f8ce"
+  },
+  {
+    "runId": "CODE-4-opus-pack",
+    "task": "CODE-4",
+    "cond": "opus-pack",
+    "model": "claude-opus-4-8",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-4-opus-pack",
+    "sid": "4d0e9642-0787-40e3-863f-3e89c0dd98a9"
+  },
+  {
+    "runId": "CODE-4-fable-bare",
+    "task": "CODE-4",
+    "cond": "fable-bare",
+    "model": "claude-fable-5",
+    "ws": "C:\\Users\\rTee3Mo\\AppData\\Local\\Temp\\claude\\C--Users-rTee3Mo\\804dc445-ab12-4b16-a3cc-d948c06e372b\\scratchpad\\evalrun\\ws\\CODE-4-fable-bare",
+    "sid": "926462e1-604e-4404-8036-5a356c8a079b"
+  }
+]

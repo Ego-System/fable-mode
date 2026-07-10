@@ -1,0 +1,13 @@
+{
+  "name": "fable",
+  "owner": {
+    "name": "Yaroslav"
+  },
+  "plugins": [
+    {
+      "name": "fable-mode",
+      "source": "./",
+      "description": "Fable Mode — Fable 5's working discipline as skills, exemplar banks, critic/judge agents, commands, an every-turn hook, and evals. Raises whatever model executes it."
+    }
+  ]
+}
