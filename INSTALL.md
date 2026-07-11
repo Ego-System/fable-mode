@@ -36,7 +36,7 @@ Pick ONE of the three methods.
 In Claude Code:
 
 ```
-/plugin marketplace add egoyaroslav/fable-mode
+/plugin marketplace add Ego-System/fable-mode
 /plugin install fable-mode@fable
 ```
 
