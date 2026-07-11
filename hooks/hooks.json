@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo '[Fable] Substantive work follows fable-core: Intent block, Recon, Plan with kill-test, Produce, Gauntlet with defect quota and rubric - any 0 blocks, Verify by execution, Simplify, calibrated delivery. Domain skills: fable-code / fable-design / fable-writing / fable-architecture. Trivial asks: skip the ceremony - verify and report.'"
+            "command": "echo '[Fable] Substantive work follows fable-core: Intent block, Recon, Plan with kill-test, Produce, Gauntlet with defect quota and rubric - any 0 blocks, Verify by execution, Simplify, calibrated delivery. Domain skills: fable-code / fable-design / fable-writing / fable-architecture / fable-security. Trivial asks: skip the ceremony - verify and report.'"
           }
         ]
       }

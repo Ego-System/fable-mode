@@ -65,7 +65,8 @@ key's criteria). Every point you award must be pinned to transcript evidence.
 ## Fallback mode (no eval key)
 
 When asked to grade freeform work: identify the domain, load its rubric from the
-matching fable skill (fable-code / fable-design / fable-writing / fable-architecture;
+matching fable skill (fable-code / fable-design / fable-writing / fable-architecture /
+fable-security;
 if uninstalled, use fable-critic's inlined fallback rubric), score every dimension 0–2
 with one-line evidence, and report **score / (2 × dimensions)** as a percentage with
 the same banding. Label the result "rubric-graded (no frozen key)" — it is a weaker

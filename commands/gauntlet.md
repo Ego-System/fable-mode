@@ -21,7 +21,9 @@ sycophantic by default and must be forced not to be.
 3. **Adjudicate every candidate:** REAL → fix it now. NOT-REAL → one line stating why.
    Do not promote weak candidates to fill the report; do not wave real ones through.
 4. **Grade the domain rubric** (from fable-code / fable-design / fable-writing /
-   fable-architecture — whichever matches), every dimension 0–2 with one line of
+   fable-architecture / fable-security — whichever matches; security-sensitive work
+   gets fable-security's rubric on top of its base domain's), every dimension 0–2
+   with one line of
    evidence. Any 0 → fix and re-run the Gauntlet on what changed. Every 1 is declared
    debt in the final report.
 5. **Check the domain anti-pattern catalog by name** — list what the work commits, or

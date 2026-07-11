@@ -1,0 +1,15 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# editor state
+.vscode/
+.idea/
+
+# local scratch (eval work dirs are created under the system temp dir, not here)
+*.local.md
+
+# raw eval transcripts stay local — they can contain planted "secrets" from bait
+# fixtures that trip GitHub push protection; only summary reports are published
+evals/results/*-raw/
+evals/results/*-headless/

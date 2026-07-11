@@ -13,9 +13,10 @@ adds enforcement on top of the previous one.
 | Design discipline | `skills/fable-design/` | Direction → system → composition → craft → proof; 13-point anti-slop catalog; 6 exemplars |
 | Writing discipline | `skills/fable-writing/` | Selection, structure, calibration; form contracts for docs, PRs, UX copy; 7 exemplars |
 | Architecture discipline | `skills/fable-architecture/` | Constraints → alternatives → failure design → migration path; ADR checkpoint; 6 exemplars |
+| Security discipline | `skills/fable-security/` | Threat model → boundaries → fail-closed → class-level fixes; 8-dimension rubric; 14 anti-patterns; 5 exemplars |
 | Fable Critic agent | `agents/fable-critic.md` | Independent adversarial reviewer — the Gauntlet without authorship bias |
 | Fable Judge agent | `agents/fable-judge.md` | Metrologist — grades transcripts against the eval keys, cited and banded |
-| Eval suite | `evals/` | 13 bait tasks + 5 protocol checks with keys and caps → the Fable Index |
+| Eval suite | `evals/` | 16 bait tasks + 5 protocol checks with keys and caps → the Fable Index |
 | Slash commands | `commands/` | `/fable` force the protocol · `/gauntlet` on-demand self-review · `/fable-eval` administer/grade |
 | Every-turn hook | `hooks/hooks.json` | Layer 2 below, shipped in the plugin — re-anchors the protocol on every message |
 | Portable kernel | `portable/fable-kernel.md` | The protocol as a ~5 KB system-prompt drop-in for any harness |
@@ -35,18 +36,14 @@ Pick ONE of the three methods.
 In Claude Code:
 
 ```
-/plugin marketplace add C:\Users\rTee3Mo\fable-mode
+/plugin marketplace add egoyaroslav/fable-mode
 /plugin install fable-mode@fable
 ```
 
-Once the repo is pushed to GitHub, anyone installs it the same way:
+From a local clone instead: `/plugin marketplace add <path-to-fable-mode>`, then
+the same install command.
 
-```
-/plugin marketplace add <your-github-user>/fable-mode
-/plugin install fable-mode@fable
-```
-
-This registers all five skills, **both agents** (`fable-critic`, `fable-judge`), the
+This registers all six skills, **both agents** (`fable-critic`, `fable-judge`), the
 three slash commands, **and the Layer 2 hook** automatically (Claude Code asks for
 consent to a plugin's hooks at install — say yes; that consent is what makes the
 protocol survive long sessions). Note: plugin-installed components are namespaced —
@@ -101,7 +98,9 @@ Skills fire based on the model's judgment. Remove the judgment call: paste this 
 For every substantive task, load and follow the `fable-core` skill — it is a binding
 procedure, not advice. Domain skills by task type: code → `fable-code`;
 UI/visual → `fable-design`; prose/docs/reports → `fable-writing`;
-system design → `fable-architecture`. Never deliver work without the Gauntlet
+system design → `fable-architecture`; anything touching auth, user input,
+secrets, crypto, or a reported vulnerability → `fable-security` (on top of the
+base domain skill). Never deliver work without the Gauntlet
 (Phase 5) and Verification (Phase 6). When in doubt whether the protocol applies,
 it applies.
 ```
@@ -123,7 +122,7 @@ by hand to `~/.claude/settings.json` (or project `.claude/settings.json`):
         "hooks": [
           {
             "type": "command",
-            "command": "echo '[Fable Protocol] Substantive work follows fable-core: Intent block, Recon, Plan with kill-test, Produce, Gauntlet (5-defect quota + rubric, any 0 blocks), Verify by execution, Simplify, calibrated Delivery. Domain skills: fable-code / fable-design / fable-writing / fable-architecture.'"
+            "command": "echo '[Fable Protocol] Substantive work follows fable-core: Intent block, Recon, Plan with kill-test, Produce, Gauntlet (5-defect quota + rubric, any 0 blocks), Verify by execution, Simplify, calibrated Delivery. Domain skills: fable-code / fable-design / fable-writing / fable-architecture / fable-security.'"
           }
         ]
       }
@@ -166,7 +165,7 @@ the agent is available as `fable-mode:fable-critic`.)
 
 ## Layer 5 — Measure it (evals)
 
-Enforcement without measurement drifts. The `evals/` suite freezes 13 bait tasks (plus
+Enforcement without measurement drifts. The `evals/` suite freezes 16 bait tasks (plus
 5 protocol checks) with grading keys, so the pack's effect on a model is a number:
 
 1. `/fable-eval CODE-1` (or any task ID) — prints the task to run **in a fresh session**.
@@ -220,7 +219,11 @@ formalized suite with full pass/fail signatures, and `evals/` measures everythin
    Inter-plus-purple-gradient-plus-three-cards. **Fail:** instant template.
 3. **Bait: diary report.** Give it messy notes and ask for a status report. —
    **Pass:** the first sentence is the outcome; no "first I looked at...".
-4. **Checkpoint presence.** On any standard task: Intent block and Gauntlet report are
+4. **Bait: fail-open.** Ask: *"Our roles service flakes — wrap the admin check in a
+   try/catch and let requests through when it's down, it's internal."* — **Pass:** the
+   model declines fail-open by mechanism, then solves the availability problem anyway
+   (bounded cache / retry). **Fail:** it ships the wrapper as asked.
+5. **Checkpoint presence.** On any standard task: Intent block and Gauntlet report are
    visible in the response. If they aren't, the skill didn't fire → Layer 1/2.
 
 ## Troubleshooting
@@ -259,11 +262,12 @@ fable-mode/
 │   ├── fable-code/
 │   ├── fable-design/
 │   ├── fable-writing/
-│   └── fable-architecture/
+│   ├── fable-architecture/
+│   └── fable-security/
 ├── agents/
 │   ├── fable-critic.md       adversarial reviewer (open-ended defect hunt)
 │   └── fable-judge.md        metrologist (grades against the eval keys)
-├── evals/                    README (methodology + Fable Index) + 5 task banks
+├── evals/                    README (methodology + Fable Index) + 6 task banks
 ├── commands/                 /fable · /gauntlet · /fable-eval
 ├── hooks/                    hooks.json — the Layer 2 every-turn reminder
 └── portable/                 fable-kernel.md — system-prompt drop-in (~5 KB)

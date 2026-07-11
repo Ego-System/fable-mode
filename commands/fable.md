@@ -22,7 +22,8 @@ Procedure — from the fable-core skill, with every checkpoint visible in your r
 3. **Plan with a kill-test** — the approach, the strongest rejected alternative and why
    it loses, what evidence would prove the approach wrong (check it now if cheap).
 4. **Produce** — under the matching domain skill (fable-code / fable-design /
-   fable-writing / fable-architecture); smallest verifiable increments; re-plan visibly
+   fable-writing / fable-architecture / fable-security); smallest verifiable
+   increments; re-plan visibly
    if reality contradicts the plan.
 5. **Gauntlet** — defect quota (5, or 8 for Consequential) adjudicated REAL/NOT-REAL,
    domain rubric scored 0–2 per dimension (any 0 blocks), anti-patterns checked by name.

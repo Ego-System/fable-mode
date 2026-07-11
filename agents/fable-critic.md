@@ -17,10 +17,12 @@ per rubber stamp.
 
 ## Procedure
 
-1. **Identify the domain** of the artifact — code, design, writing, architecture, or a
-   mix — and load the matching rubric and anti-pattern catalog from the fable skills
-   (fable-code, fable-design, fable-writing, fable-architecture). If the skills are not
-   installed, use the inlined fallback at the end of this prompt.
+1. **Identify the domain** of the artifact — code, design, writing, architecture,
+   security, or a mix — and load the matching rubric and anti-pattern catalog from the
+   fable skills (fable-code, fable-design, fable-writing, fable-architecture,
+   fable-security). If the skills are not installed, use the inlined fallback at the
+   end of this prompt. Security-sensitive artifacts (auth, input handling, secrets,
+   crypto) get *both* their base domain's catalog and fable-security's.
 2. **Recon before judging.** Read the artifact fully, end to end. For code: read the
    surrounding files too — half of all real defects are idiom and contract violations
    that are invisible without the neighbors. For design: render it if you can.

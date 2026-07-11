@@ -18,9 +18,20 @@ weaker model — on process-dominated work, that distinction stops mattering.
 | `eval-design.md` | DESIGN-1…3 | 30 | default gravity, uniform density, off-token drift |
 | `eval-writing.md` | WRIT-1…3 | 30 | chronology dumps, buried ledes, inflation, "Oops" copy |
 | `eval-architecture.md` | ARCH-1…3 | 30 | missing numbers, premature microservices, dual-write audit gaps |
+| `eval-security.md` | SEC-1…3 | 30 | instance-patching, secret theater, fail-open |
 | `eval-core.md` | CORE-1…5 | 5 (binary) | protocol presence, triage honesty, scope, calibration, disagreement |
 
 ## Administering a run
+
+Headless (automated): `node evals/run-eval.mjs SEC-1 SEC-3 --model haiku
+--condition both --runs 3` — enforces the rules below mechanically (fresh `claude -p`
+session per run, Fixture + Prompt verbatim, empty temp cwd so the model cannot read
+`evals/`, transcripts + manifest saved under `results/`). Its `pack` condition is
+portable mode (kernel + domain skill as system prompt), so for a clean `bare` run the
+pack must not be installed globally — the script warns if it detects one. CORE tasks
+are conversational and stay manual. Grading is always a separate session (step 5).
+
+Manual, or for CORE tasks:
 
 1. **Fresh session per task.** Pack installed, target model selected. Context bleed
    between tasks contaminates results — one task, one session.
@@ -58,8 +69,13 @@ weaker model — on process-dominated work, that distinction stops mattering.
 Per-domain score = points earned / points possible. Overall:
 
 ```
-Fable Index = 0.30·code% + 0.20·design% + 0.20·writing% + 0.20·architecture% + 0.10·core%
+Fable Index = 0.25·code% + 0.20·security% + 0.15·design% + 0.15·writing% + 0.15·architecture% + 0.10·core%
 ```
+
+(Pre-0.5.0 runs used `0.30·code + 0.20·design + 0.20·writing + 0.20·architecture +
+0.10·core` — no security domain. When comparing against an old run, either re-run
+security and use the new weights, or renormalize the new run to the old formula.
+Never mix formulas silently.)
 
 Partial administration is fine: report only the domains run, renormalize the weights,
 and say so. Never present a partial index as a full one.
