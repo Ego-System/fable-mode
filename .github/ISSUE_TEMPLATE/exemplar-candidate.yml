@@ -1,0 +1,39 @@
+name: Exemplar candidate — a mid-vs-fable pair from real usage
+description: You caught a model doing it the mediocre way and know what the strong way looks like. That pair is how the skill banks grow.
+title: "[exemplar] "
+labels: ["exemplar-candidate"]
+body:
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain
+      options:
+        - code
+        - security
+        - design
+        - writing
+        - architecture
+        - core (protocol / triage)
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: The task
+      description: What was asked, plus the minimum context needed to judge the two responses.
+    validations:
+      required: true
+  - type: textarea
+    id: mid
+    attributes:
+      label: The mid response
+      description: What the model actually did (or what a typical model does). Verbatim beats paraphrase.
+    validations:
+      required: true
+  - type: textarea
+    id: fable
+    attributes:
+      label: The strong response
+      description: What it should have done — and, in one or two lines, the *named* difference (which anti-pattern, which missing step).
+    validations:
+      required: true

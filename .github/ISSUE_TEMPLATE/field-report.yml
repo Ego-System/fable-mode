@@ -1,0 +1,52 @@
+name: Field report — how did the pack perform?
+description: Used Fable Mode on real work? Good or bad, this is the data the project runs on.
+title: "[field] "
+labels: ["field-report"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      placeholder: e.g. Sonnet 5, Haiku 4.5, Opus 4.8
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Install
+      options:
+        - Plugin (Claude Code)
+        - Skills upload (claude.ai)
+        - Portable kernel (--append-system-prompt)
+        - Other / manual
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: What did you ask for?
+      description: The task, roughly as you gave it. Redact anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: >-
+        Where the discipline visibly helped, where it got in the way (verbosity,
+        wrong triage, steps skipped), or where it made no difference. Quotes from
+        the transcript are the most useful evidence.
+    validations:
+      required: true
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Verdict vs the same model without the pack
+      options:
+        - Clearly better
+        - Slightly better
+        - No visible difference
+        - Worse
+        - Didn't compare
+    validations:
+      required: true

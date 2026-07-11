@@ -1,7 +1,7 @@
 {
   "name": "fable-mode",
   "description": "Fable Mode — the working discipline of Claude Fable 5: skills (core protocol, code, design, writing, architecture, security) with exemplar banks, critic + judge agents, /fable commands, an every-turn hook, and a measurable eval suite. Any Claude model, Fable grade, provably.",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "author": {
     "name": "Yaroslav"
   }

@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.5.1 — 2026-07-11 · field-testing phase opens
+
+The pack is built and lab-measured; this release turns the repo outward and asks
+for real-world data.
+
+### Added
+- **`CONTRIBUTING.md`** — what the project needs from users, in order of value:
+  field reports from real usage (null results explicitly wanted), eval runs on
+  unmeasured models, exemplar candidates from real sessions. Skill-text PRs must
+  come with a measured delta.
+- **Issue templates** — structured *field report* (model, install, task, what the
+  discipline visibly did, verdict vs bare) and *exemplar candidate*
+  (domain, task, mid response, strong response) forms.
+- **README "Field testing" section** — the ask, front and center.
+
 ## 0.5.0 — 2026-07-10 · the security domain
 
 Fifth domain skill: defensive security — the discipline Fable 5 is strongest in,

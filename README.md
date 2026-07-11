@@ -2,7 +2,7 @@
 
 **The working discipline of Claude Fable 5 — distilled by Fable 5 itself into installable skills, so that any Claude model works with its method, taste, and judgment.**
 
-![version](https://img.shields.io/badge/version-0.5.0-blue)
+![version](https://img.shields.io/badge/version-0.5.1-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![dependencies](https://img.shields.io/badge/dependencies-none-lightgrey)
 ![works with](https://img.shields.io/badge/works%20with-Claude%20Code%20·%20claude.ai%20·%20Agent%20SDK-8A2BE2)
@@ -112,6 +112,25 @@ hooks/                  Every-turn protocol reminder — ships with the plugin i
 portable/               fable-kernel.md: the protocol as a ~5 KB system-prompt drop-in
 .claude-plugin/         Manifests — the repo installs as a plugin with one command
 ```
+
+## Field testing — what this project needs from you
+
+The pack is built and lab-measured; the current phase is **real-world testing**.
+If you install it, you are the experiment — and three kinds of report move the
+project forward:
+
+1. **[Field reports](../../issues/new?template=field-report.yml)** — use it on real
+   work for a few days, then say what the discipline visibly did: helped, hurt
+   (verbosity, wrong triage), or nothing. Null results are wanted — the Opus ≈ 0
+   above is published, not hidden.
+2. **Eval numbers on unmeasured models** — only two model×domain cells are
+   measured so far. `evals/run-eval.mjs` runs a bank headless, bare vs pack;
+   share the delta in an issue.
+3. **[Exemplar candidates](../../issues/new?template=exemplar-candidate.yml)** —
+   real mid-vs-strong response pairs from your sessions; that's how the skill
+   banks grow.
+
+Details and ground rules: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Roadmap
 
